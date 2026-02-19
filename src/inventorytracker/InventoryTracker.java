@@ -10,10 +10,11 @@ package inventorytracker;
  */
 public class InventoryTracker {
 
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
         System.out.println("Inventory Tracker Application Started");
+    }
+
+    public static void checkStockLevel() {
+        System.out.println("Checking stock levels...");
     }
 }
