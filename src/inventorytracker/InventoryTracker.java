@@ -17,4 +17,8 @@ public class InventoryTracker {
     public static void checkStockLevel() {
         System.out.println("Checking stock levels...");
     }
+
+    public static void alertLowStock() {
+        System.out.println("Alert: Stock level is low!");
+    }
 }
